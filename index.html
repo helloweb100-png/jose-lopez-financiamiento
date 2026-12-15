@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jose Lopez Financiamiento | Préstamos de dinero en 13 cuotas semanales</title>
+<meta name="description" content="Préstamos de dinero para todo tipo de personas. Paga en 13 cuotas semanales del 10% del préstamo. Haz tu simulación y solicita por WhatsApp.">
+<meta name="theme-color" content="#07122E">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo-sm.png">
+<link rel="apple-touch-icon" href="assets/logo-sm.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Jose Lopez Financiamiento">
+<meta property="og:title" content="Jose Lopez Financiamiento | Préstamos en 13 cuotas semanales">
+<meta property="og:description" content="13 cuotas semanales del 10% del préstamo. Reglas claras desde la semana 1 y trato directo por WhatsApp.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jose Lopez Financiamiento | Préstamos de dinero">
+<meta name="twitter:description" content="13 cuotas semanales del 10% del préstamo. Trato directo por WhatsApp.">
+<meta name="twitter:image" content="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  "name": "Jose Lopez Financiamiento",
+  "description": "Préstamos de dinero para todo tipo de personas. Se pagan en 13 cuotas semanales, cada una del 10% del préstamo.",
+  "telephone": "+52 312 121 9656",
+  "image": "assets/logo.png",
+  "logo": "assets/logo.png"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type":"Question","name":"¿Cómo se paga?","acceptedAnswer":{"@type":"Answer","text":"En 13 cuotas semanales. Cada cuota es el 10% del préstamo."} },
+    {"@type":"Question","name":"¿Cuánto pagaré en total?","acceptedAnswer":{"@type":"Answer","text":"13 cuotas del 10% suman el 130% del monto prestado. Con $1,000 son 13 cuotas de $100: $1,300 en total."} },
+    {"@type":"Question","name":"¿Cuánto dura?","acceptedAnswer":{"@type":"Answer","text":"13 semanas, un poco más de tres meses."} },
+    {"@type":"Question","name":"¿Para quién es?","acceptedAnswer":{"@type":"Answer","text":"Para todo tipo de personas que necesiten un préstamo."} },
+    {"@type":"Question","name":"¿Cómo empiezo?","acceptedAnswer":{"@type":"Answer","text":"Escríbele a Jose por WhatsApp, cuéntale cuánto necesitas y él te explica lo que sigue."} },
+    {"@type":"Question","name":"¿Qué requisitos piden?","acceptedAnswer":{"@type":"Answer","text":"Los platicas directamente por WhatsApp según tu caso."} },
+    {"@type":"Question","name":"¿Qué monto puedo pedir?","acceptedAnswer":{"@type":"Answer","text":"El monto se platica por WhatsApp. Usa el simulador para ver cómo quedarían tus cuotas."} }
+  ]
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Símbolos reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE29A"/><stop offset=".32" stop-color="#F4C95D"/><stop offset=".62" stop-color="#D9A441"/><stop offset="1" stop-color="#9C6F1F"/>
+    </linearGradient>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M4 12h15M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-person" viewBox="0 0 40 40"><circle cx="20" cy="13" r="7" fill="currentColor"/><path fill="currentColor" d="M5 36c0-8.3 6.7-14 15-14s15 5.700 15 14z"/></symbol>
+    <symbol id="coin-back" viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="98" fill="url(#gGold)"/>
+      <circle cx="100" cy="100" r="86" fill="none" stroke="#7a520f" stroke-opacity=".55" stroke-width="2"/>
+      <circle cx="100" cy="100" r="78" fill="none" stroke="#FFF1C4" stroke-opacity=".6" stroke-width="1" stroke-dasharray="2 5"/>
+      <text x="100" y="138" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="118" fill="#7a520f" fill-opacity=".85">$</text>
+      <text x="100" y="134" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="800" font-size="118" fill="#FFF1C4" fill-opacity=".55">$</text>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- Cargador: apertura de bóveda -->
+<div id="loader" role="status" aria-live="polite" aria-label="Cargando">
+  <div class="l-top" aria-hidden="true"></div>
+  <div class="l-bot" aria-hidden="true"></div>
+  <div class="l-center">
+    <div class="l-logo">
+      <svg viewBox="0 0 160 160" aria-hidden="true"><circle class="l-ring" cx="80" cy="80" r="70" fill="none" stroke="#F4C95D" stroke-width="2" stroke-linecap="round" transform="rotate(-90 80 80)"/></svg>
+      <img src="assets/logo-sm.png" alt="" width="112" height="112">
+    </div>
+    <p class="l-text">ABRIENDO BÓVEDA · <span id="lPct">000</span>%</p>
+  </div>
+</div>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Encabezado -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#inicio" aria-label="Jose Lopez Financiamiento, ir al inicio">
+      <img src="assets/logo-sm.png" alt="Logo de Jose Lopez Financiamiento: medallón dorado con sombrero y signo de pesos" width="40" height="40">
+      <span><b>Jose Lopez</b><small>FINANCIAMIENTO</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#reglas">Reglas</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#calendario">Calendario</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <a class="btn btn-sm mag nav-cta" href="#contacto" data-wa data-msg="Hola Jose, vi tu página y quiero mi préstamo. ¿Me explicas cómo funciona?"><span>Quiero mi préstamo</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#reglas" style="--i:0">Reglas</a>
+    <a href="#como-funciona" style="--i:1">Cómo funciona</a>
+    <a href="#simulador" style="--i:2">Simulador</a>
+    <a href="#calendario" style="--i:3">Calendario</a>
+    <a href="#preguntas" style="--i:4">Preguntas</a>
+    <a class="btn" href="#contacto" data-wa data-msg="Hola Jose, vi tu página y quiero mi préstamo. ¿Me explicas cómo funciona?" style="--i:5"><span>Quiero mi préstamo</span></a>
+  </nav>
+</div>
+
+<main id="contenido">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+  <div class="hgrid" aria-hidden="true" id="hgrid"></div>
+  <canvas class="hcanvas" id="heroCanvas" aria-hidden="true"></canvas>
+
+  <div class="wrap hero-grid">
+    <div class="hero-text" id="heroText">
+      <p class="kicker hero-el" style="--d:.05"><span class="dot"></span>Jose Lopez Financiamiento · Préstamos de dinero</p>
+      <h1 id="h1" class="mask hero-h1">
+        <span class="line"><span style="--l:0">Préstamos de dinero</span></span>
+        <span class="line"><span style="--l:1">con <em class="gold-t">reglas claras</em></span></span>
+        <span class="line"><span style="--l:2">desde la semana 1.</span></span>
+      </h1>
+      <p class="sub hero-el" style="--d:.5">13 cuotas semanales del 10% del préstamo. Sabes cuánto pagas, cuándo y hasta cuándo, para todo tipo de personas que necesiten un préstamo.</p>
+      <div class="cta-row hero-el" style="--d:.65">
+        <a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, quiero mi préstamo. Vi que se paga en 13 cuotas semanales del 10%. ¿Cómo empezamos?"><span>Quiero mi préstamo</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#calendario"><span>Ver cómo se paga</span></a>
+      </div>
+      <p class="micro hero-el" style="--d:.8">13 cuotas · 10% semanal · Trato directo por WhatsApp</p>
+    </div>
+
+    <div class="stage-wrap">
+      <div class="stage-par" id="stagePar">
+        <div class="stage" aria-hidden="true">
+          <div class="halo"></div>
+          <svg class="ring" id="ring" viewBox="-110 -110 220 220" focusable="false"></svg>
+          <div class="orbit o1"></div>
+          <div class="orbit o2"></div>
+          <div class="coin-wrap" id="coinWrap">
+            <div class="coin-float">
+              <div class="coin-tilt" id="heroTilt">
+                <div class="coin" id="heroCoin">
+                  <div class="face front"><img src="assets/logo.png" alt="" width="300" height="300"><span class="shine"></span></div>
+                  <div class="face back"><svg viewBox="0 0 200 200"><use href="#coin-back"/></svg></div>
+                  <div class="edge" data-edge></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="chip c1 hero-el" style="--d:.7"><span>13 cuotas semanales</span></div>
+          <div class="chip c2 hero-el" style="--d:.85"><span>Cuota fija: 10% del préstamo</span></div>
+          <div class="chip c3 hero-el" style="--d:1"><span>Todo tipo de personas</span></div>
+          <div class="live hero-el" style="--d:1.1">
+            <small>SEMANA <b id="liveN">4</b> DE 13</small>
+            <div class="segs" id="segs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#manifiesto" aria-label="Deslizar para ver más"><i></i><span>DESLIZA</span></a>
+</section>
+
+<!-- Marquesina -->
+<div class="band" aria-hidden="true">
+  <div class="mq" data-mq data-dir="-1" data-speed="1.1" data-scroll="1">
+    <div class="mq-track">
+      <span>13 CUOTAS SEMANALES ✦ 10% DEL PRÉSTAMO ✦ TODO TIPO DE PERSONAS ✦ TRATO DIRECTO POR WHATSAPP ✦ REGLAS CLARAS ✦&nbsp;</span>
+      <span>13 CUOTAS SEMANALES ✦ 10% DEL PRÉSTAMO ✦ TODO TIPO DE PERSONAS ✦ TRATO DIRECTO POR WHATSAPP ✦ REGLAS CLARAS ✦&nbsp;</span>
+    </div>
+  </div>
+</div>
+
+<!-- S1 · Manifiesto -->
+<section class="manifest" id="manifiesto" aria-labelledby="manLabel">
+  <div class="man-sticky">
+    <div class="man-grid" aria-hidden="true"></div>
+    <svg class="crown crown-man" id="crownMan" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"></svg>
+    <div class="wrap">
+      <p class="label" id="manLabel">01 — LA REGLA</p>
+      <p class="man-text" id="manText">Pedir dinero no debería sentirse como adivinar. Aquí hay una sola regla y la ves completa desde el primer día: <strong class="mk">13 cuotas semanales</strong>, cada una del <strong class="mk">10%</strong> de tu préstamo. Sin vueltas. Sin misterio. Tú haces la cuenta; nosotros te la ponemos enfrente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- S2 · Reglas -->
+<section class="sec dark diag bento-sec" id="reglas" aria-labelledby="t-reglas" style="--prev:var(--ivory)">
+  <div class="wrap">
+    <p class="label rv">02 — LOS NÚMEROS</p>
+    <h2 class="h2 mask rv-h" id="t-reglas"><span class="line"><span style="--l:0">Las reglas,</span></span> <span class="line"><span style="--l:1">a la vista.</span></span></h2>
+    <p class="lead rv" style="--d:.15s">Lo esencial para decidir, sin buscar la letra chiquita.</p>
+
+    <div class="bento">
+      <article class="bcard bA rv glow" data-rv="up">
+        <div class="bars" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></div>
+        <div class="bA-in">
+          <p class="big gold-t" data-count="13" aria-label="13">13</p>
+          <h3>cuotas semanales</h3>
+          <p>Una por semana. Cuando llegas a la 13, terminaste.</p>
+        </div>
+      </article>
+      <article class="bcard bB rv glow" data-rv="up" style="--d:.1s">
+        <svg class="ring10" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <circle cx="60" cy="60" r="54" fill="none" stroke="rgba(244,201,93,.16)" stroke-width="8"/>
+          <circle class="arc" cx="60" cy="60" r="54" fill="none" stroke="url(#gGold)" stroke-width="8" stroke-linecap="round" stroke-dasharray="33.93 339.3" transform="rotate(-90 60 60)"/>
+          <circle class="tip" cx="91.74" cy="16.31" r="6" fill="#FFE29A"/>
+        </svg>
+        <p class="pct gold-t"><span data-count="10">10</span>%</p>
+        <p>del préstamo en cada cuota. Siempre el mismo porcentaje.</p>
+      </article>
+      <article class="bcard bC rv glow" data-rv="up" style="--d:.2s">
+        <div class="people" aria-hidden="true">
+          <svg style="--i:0"><use href="#i-person"/></svg><svg style="--i:1"><use href="#i-person"/></svg><svg style="--i:2"><use href="#i-person"/></svg><svg style="--i:3"><use href="#i-person"/></svg>
+          <svg style="--i:4"><use href="#i-person"/></svg><svg style="--i:5"><use href="#i-person"/></svg><svg style="--i:6"><use href="#i-person"/></svg><svg style="--i:7"><use href="#i-person"/></svg>
+          <svg style="--i:8"><use href="#i-person"/></svg><svg style="--i:9"><use href="#i-person"/></svg><svg style="--i:10"><use href="#i-person"/></svg><svg style="--i:11"><use href="#i-person"/></svg>
+        </div>
+        <p>Para todo tipo de personas que necesiten un préstamo.</p>
+      </article>
+      <article class="bcard bD rv glow" data-rv="up" style="--d:.1s">
+        <div class="chat" aria-hidden="true">
+          <small class="chat-tag">Así de simple empieza</small>
+          <div class="bub me b1">Hola, quiero un préstamo 👋</div>
+          <div class="bub them typing"><i></i><i></i><i></i></div>
+          <div class="bub them b2">¡Va! Cuéntame cuánto necesitas y te explico cómo funciona.</div>
+        </div>
+        <div class="bD-text">
+          <h3>Un mensaje y ya estamos platicando.</h3>
+          <a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, estoy listo para platicar sobre un préstamo."><span>Estoy listo para platicar</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- S3 · Cómo funciona -->
+<section class="sec darkest diag hs" id="como-funciona" aria-labelledby="t-como" style="--prev:var(--navy-900)">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="hs-sticky">
+    <div class="wrap hs-head">
+      <p class="label rv">03 — EL CAMINO</p>
+      <h2 class="h2 mask rv-h" id="t-como"><span class="line"><span style="--l:0">Del «hola» a la semana 13,</span></span> <span class="line"><span style="--l:1">en 4 pasos.</span></span></h2>
+    </div>
+    <div class="steps-wrap">
+      <div class="vline" aria-hidden="true"><i id="vFill"></i><img id="miniV" src="assets/logo-sm.png" alt="" width="44" height="44"></div>
+      <ol class="track" id="track">
+        <li class="panel rv" data-n="01">
+          <span class="num" aria-hidden="true">01</span>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path class="draw" pathLength="1" d="M8 12h48v30H30l-12 10V42H8z"/><path class="draw" pathLength="1" d="M20 24h24M20 32h14"/></svg>
+          <h3>Escríbenos por WhatsApp</h3>
+          <p>Un mensaje basta. Dinos cuánto necesitas y para qué.</p>
+        </li>
+        <li class="panel rv" data-n="02" style="--d:.08s">
+          <span class="num" aria-hidden="true">02</span>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path class="draw" pathLength="1" d="M16 6h24l10 10v42H16z"/><path class="draw" pathLength="1" d="M40 6v12h10M24 30h18M24 40h18M24 50h10"/></svg>
+          <h3>Platicamos las condiciones</h3>
+          <p>Te explicamos los requisitos y cómo se paga: 13 cuotas semanales del 10% del préstamo.</p>
+        </li>
+        <li class="panel rv" data-n="03" style="--d:.16s">
+          <span class="num" aria-hidden="true">03</span>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle class="draw" pathLength="1" cx="32" cy="32" r="24"/><path class="draw" pathLength="1" d="M20 33l9 9 16-18"/></svg>
+          <h3>Tú decides</h3>
+          <p>Con la cuenta a la vista, avanzas solo si te late.</p>
+        </li>
+        <li class="panel rv" data-n="04" style="--d:.24s">
+          <span class="num" aria-hidden="true">04</span>
+          <svg class="ico" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect class="draw" pathLength="1" x="8" y="14" width="48" height="42" rx="6"/><path class="draw" pathLength="1" d="M8 27h48M20 7v14M44 7v14M22 40h8M36 40h6"/></svg>
+          <h3>Pagas 13 semanas y listo</h3>
+          <p>Una cuota por semana. Al llegar a la 13, terminaste.</p>
+        </li>
+        <li class="panel panel-cta rv" data-n="05" style="--d:.32s">
+          <h3 class="gold-t">¿Empezamos?</h3>
+          <p>Un mensaje y Jose te cuenta todo con calma.</p>
+          <a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, vi cómo funciona y quiero empezar. ¿Me explicas los siguientes pasos?"><span>Escríbele a Jose ahora</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </li>
+      </ol>
+      <div class="rail" aria-hidden="true">
+        <div class="rail-line"><i id="railFill"></i></div>
+        <b style="--p:0%"></b><b style="--p:25%"></b><b style="--p:50%"></b><b style="--p:75%"></b><b style="--p:100%"></b>
+        <img id="miniH" src="assets/logo-sm.png" alt="" width="44" height="44">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 · Simulador -->
+<section class="sec light diag sim" id="simulador" aria-labelledby="t-sim" style="--prev:var(--navy-950)">
+  <div class="wrap">
+    <p class="label rv">04 — TU CUENTA</p>
+    <h2 class="h2 mask rv-h" id="t-sim"><span class="line"><span style="--l:0">Haz la cuenta</span></span> <span class="line"><span style="--l:1">tú mismo.</span></span></h2>
+    <p class="lead rv" style="--d:.15s">Escribe cuánto necesitas y mira tus 13 cuotas al instante.</p>
+
+    <div class="sim-grid">
+      <div class="sim-form rv" data-rv="left">
+        <label class="sim-label" for="monto">¿Cuánto necesitas?</label>
+        <div class="money">
+          <span aria-hidden="true">$</span>
+          <input id="monto" name="monto" type="text" inputmode="numeric" autocomplete="off" value="5,000" aria-describedby="simNota">
+        </div>
+        <p class="ex-label">Ejemplos</p>
+        <div class="chips" role="group" aria-label="Montos de ejemplo">
+          <button type="button" class="pill" data-v="1000">$1,000</button>
+          <button type="button" class="pill" data-v="3000">$3,000</button>
+          <button type="button" class="pill on" data-v="5000">$5,000</button>
+          <button type="button" class="pill" data-v="10000">$10,000</button>
+        </div>
+        <p class="note" id="simNota">Simulación ilustrativa con la regla de 13 cuotas × 10%. Monto, requisitos y aprobación los confirmas con Jose por WhatsApp.</p>
+      </div>
+
+      <div class="ticket-wrap rv" data-rv="up" style="--d:.1s">
+        <div class="ticket" id="ticket">
+          <div class="trow"><span class="mono">PRÉSTAMO</span><b id="rPrest">$5,000</b></div>
+          <div class="trow big"><span class="mono">CUOTA SEMANAL (10%)</span><b class="gold-t" id="rCuota">$500</b></div>
+          <div class="tdiv" aria-hidden="true"></div>
+          <div class="trow"><span class="mono">NÚMERO DE CUOTAS</span><b>13 semanas</b></div>
+          <div class="trow"><span class="mono">TOTAL DE LAS 13 CUOTAS</span><b id="rTotal">$6,500</b></div>
+          <p class="tnote">13 × 10% = 130% del préstamo</p>
+          <div class="tbars" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></div>
+        </div>
+        <a class="btn mag sim-cta" id="simCta" href="#contacto" data-wa data-msg="Hola Jose, quiero un préstamo de $5,000. Según la simulación serían 13 cuotas semanales de $500."><span id="simCtaT">Quiero este préstamo de $5,000</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S5 · Calendario -->
+<section class="sec dark diag cal" id="calendario" aria-labelledby="t-cal" style="--prev:var(--ivory)">
+  <canvas class="rain" id="rain" aria-hidden="true"></canvas>
+  <div class="cal-sticky">
+    <div class="wrap">
+      <p class="label rv">05 — TU CAMINO DE PAGO</p>
+      <div class="cal-head">
+        <h2 class="h2 mask rv-h" id="t-cal"><span class="line"><span style="--l:0">13 semanas.</span></span> <span class="line"><span style="--l:1">Un pago por semana.</span></span></h2>
+        <p class="counter" aria-live="off">SEMANA <b id="calN">0</b> / 13</p>
+      </div>
+      <ol class="cells" id="cells">
+        <li class="cell" style="--i:0"><div class="cin"><div class="cf"><small>SEMANA</small><b>1</b></div><div class="cb"><b>10%</b><small>S1 · 1 de 13</small></div></div></li>
+        <li class="cell" style="--i:1"><div class="cin"><div class="cf"><small>SEMANA</small><b>2</b></div><div class="cb"><b>10%</b><small>S2 · 2 de 13</small></div></div></li>
+        <li class="cell" style="--i:2"><div class="cin"><div class="cf"><small>SEMANA</small><b>3</b></div><div class="cb"><b>10%</b><small>S3 · 3 de 13</small></div></div></li>
+        <li class="cell" style="--i:3"><div class="cin"><div class="cf"><small>SEMANA</small><b>4</b></div><div class="cb"><b>10%</b><small>S4 · 4 de 13</small></div></div></li>
+        <li class="cell" style="--i:4"><div class="cin"><div class="cf"><small>SEMANA</small><b>5</b></div><div class="cb"><b>10%</b><small>S5 · 5 de 13</small></div></div></li>
+        <li class="cell" style="--i:5"><div class="cin"><div class="cf"><small>SEMANA</small><b>6</b></div><div class="cb"><b>10%</b><small>S6 · 6 de 13</small></div></div></li>
+        <li class="cell" style="--i:6"><div class="cin"><div class="cf"><small>SEMANA</small><b>7</b></div><div class="cb"><b>10%</b><small>S7 · 7 de 13</small></div></div></li>
+        <li class="cell" style="--i:7"><div class="cin"><div class="cf"><small>SEMANA</small><b>8</b></div><div class="cb"><b>10%</b><small>S8 · 8 de 13</small></div></div></li>
+        <li class="cell" style="--i:8"><div class="cin"><div class="cf"><small>SEMANA</small><b>9</b></div><div class="cb"><b>10%</b><small>S9 · 9 de 13</small></div></div></li>
+        <li class="cell" style="--i:9"><div class="cin"><div class="cf"><small>SEMANA</small><b>10</b></div><div class="cb"><b>10%</b><small>S10 · 10 de 13</small></div></div></li>
+        <li class="cell" style="--i:10"><div class="cin"><div class="cf"><small>SEMANA</small><b>11</b></div><div class="cb"><b>10%</b><small>S11 · 11 de 13</small></div></div></li>
+        <li class="cell" style="--i:11"><div class="cin"><div class="cf"><small>SEMANA</small><b>12</b></div><div class="cb"><b>10%</b><small>S12 · 12 de 13</small></div></div></li>
+        <li class="cell" style="--i:12"><div class="cin"><div class="cf"><small>SEMANA</small><b>13</b></div><div class="cb"><b>10%</b><small>S13 · 13 de 13</small></div></div></li>
+        <li class="cell final" style="--i:13"><div class="cin"><div class="cf"><small>META</small><b>✦</b></div><div class="cb"><b>¡Terminaste!</b><small>Semana 13 y listo.</small></div></div></li>
+      </ol>
+      <div class="cal-cta rv">
+        <a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, quiero empezar mi semana 1. ¿Qué necesito para arrancar?"><span>Quiero empezar mi semana 1</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S6 · Compromisos -->
+<section class="sec cream diag comp" id="compromisos" aria-labelledby="t-comp" style="--prev:var(--navy-900)">
+  <div class="wrap">
+    <p class="label rv">06 — LO QUE PROMETEMOS</p>
+    <h2 class="h2 mask rv-h" id="t-comp"><span class="line"><span style="--l:0">Reglas claras.</span></span> <span class="line"><span style="--l:1">Trato directo.</span></span></h2>
+    <div class="comp-grid" id="compGrid">
+      <div class="comp-coin">
+        <div class="comp-sticky" aria-hidden="true">
+          <div class="halo halo-b"></div>
+          <div class="coin-wrap big-wrap">
+            <div class="coin-tilt" id="bigTilt">
+              <div class="coin big" id="bigCoin">
+                <div class="face front"><img src="assets/logo.png" alt="" width="300" height="300"><span class="shine"></span></div>
+                <div class="face back"><svg viewBox="0 0 200 200"><use href="#coin-back"/></svg></div>
+                <div class="edge" data-edge></div>
+              </div>
+            </div>
+          </div>
+          <div class="floor" id="floor"></div>
+        </div>
+      </div>
+      <div class="comp-list">
+        <ul class="cards" id="cards">
+          <li class="card" style="--n:0"><div class="card-in rv"><span class="mono num-s">01</span><h3>Una sola regla</h3><p>13 cuotas semanales de 10% del préstamo. Siempre la misma cuenta.</p></div></li>
+          <li class="card" style="--n:1"><div class="card-in rv"><span class="mono num-s">02</span><h3>Trato directo</h3><p>Platicas por WhatsApp, a tu ritmo y sin vueltas.</p></div></li>
+          <li class="card" style="--n:2"><div class="card-in rv"><span class="mono num-s">03</span><h3>Para todo tipo de personas</h3><p>Si necesitas un préstamo, puedes platicarlo. Aquí no hay un solo perfil de cliente.</p></div></li>
+          <li class="card" style="--n:3"><div class="card-in rv"><span class="mono num-s">04</span><h3>Todo claro antes del sí</h3><p>Te explicamos monto, cuotas y requisitos antes de que aceptes.</p></div></li>
+        </ul>
+        <div class="comp-cta rv">
+          <a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, me late lo de las reglas claras. Quiero platicar mi préstamo."><span>Sí, quiero reglas claras</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S7 · Para ti -->
+<section class="sec dark diag para" id="para-ti" aria-labelledby="t-para" style="--prev:var(--ivory-2)">
+  <div class="pulse" aria-hidden="true"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i></div>
+  <div class="para-in wrap">
+    <div class="para-text" id="paraText">
+      <h2 id="t-para" class="para-h">
+        <span class="pl">Si necesitas un préstamo para</span>
+        <span class="slot" aria-label="un imprevisto, un proyecto, un negocio propio, un gasto grande, un respiro o un nuevo comienzo"><span class="slot-list" aria-hidden="true"><span>un imprevisto</span><span>un proyecto</span><span>un negocio propio</span><span>un gasto grande</span><span>un respiro</span><span>un nuevo comienzo</span><span>un imprevisto</span></span></span>
+        <span class="pl">aquí lo platicamos.</span>
+      </h2>
+      <div class="para-cta rv"><a class="btn mag" href="#contacto" data-wa data-msg="Hola Jose, quiero contarte qué necesito y ver cómo puedo pagar mi préstamo en 13 cuotas semanales."><span>Cuéntanos qué necesitas</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+  <div class="mqs" aria-hidden="true">
+    <div class="mq mq-chips" data-mq data-dir="-1" data-speed=".8" data-scroll="1.4"><div class="mq-track">
+      <span class="chipset"><i>un imprevisto</i><i>un proyecto</i><i>un negocio propio</i><i>un gasto grande</i><i>un respiro</i><i>un nuevo comienzo</i></span>
+      <span class="chipset"><i>un imprevisto</i><i>un proyecto</i><i>un negocio propio</i><i>un gasto grande</i><i>un respiro</i><i>un nuevo comienzo</i></span>
+    </div></div>
+    <div class="mq mq-chips" data-mq data-dir="1" data-speed=".7" data-scroll="1.4"><div class="mq-track">
+      <span class="chipset"><i>un nuevo comienzo</i><i>un respiro</i><i>un gasto grande</i><i>un negocio propio</i><i>un proyecto</i><i>un imprevisto</i></span>
+      <span class="chipset"><i>un nuevo comienzo</i><i>un respiro</i><i>un gasto grande</i><i>un negocio propio</i><i>un proyecto</i><i>un imprevisto</i></span>
+    </div></div>
+  </div>
+</section>
+
+<!-- S8 · Preguntas -->
+<section class="sec light diag faq" id="preguntas" aria-labelledby="t-faq" style="--prev:var(--navy-900)">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <p class="label rv">07 — DUDAS</p>
+      <h2 class="h2 mask rv-h" id="t-faq"><span class="line"><span style="--l:0">Lo que todos</span></span> <span class="line"><span style="--l:1">preguntan.</span></span></h2>
+      <p class="lead rv" style="--d:.15s">¿No está tu duda? Escríbele a Jose.</p>
+      <a class="btn mag rv" style="--d:.25s" href="#contacto" data-wa data-msg="Hola Jose, tengo una duda sobre los préstamos."><span>Pregúntala por WhatsApp</span><svg class="ar" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="acc" id="acc">
+      <div class="qa rv"><h3><button type="button" id="q1" aria-expanded="false" aria-controls="a1"><span>¿Cómo se paga?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>En 13 cuotas semanales. Cada cuota es el 10% del préstamo.</p></div></div></div>
+      <div class="qa rv" style="--d:.05s"><h3><button type="button" id="q2" aria-expanded="false" aria-controls="a2"><span>¿Cuánto pagaré en total?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>13 cuotas del 10% suman el 130% del monto prestado. Con $1,000 son 13 cuotas de $100: $1,300 en total.</p></div></div></div>
+      <div class="qa rv" style="--d:.1s"><h3><button type="button" id="q3" aria-expanded="false" aria-controls="a3"><span>¿Cuánto dura?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>13 semanas, un poco más de tres meses.</p></div></div></div>
+      <div class="qa rv" style="--d:.15s"><h3><button type="button" id="q4" aria-expanded="false" aria-controls="a4"><span>¿Para quién es?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>Para todo tipo de personas que necesiten un préstamo.</p></div></div></div>
+      <div class="qa rv" style="--d:.2s"><h3><button type="button" id="q5" aria-expanded="false" aria-controls="a5"><span>¿Cómo empiezo?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>Escríbele a Jose por WhatsApp, cuéntale cuánto necesitas y él te explica lo que sigue.</p></div></div></div>
+      <div class="qa rv" style="--d:.25s"><h3><button type="button" id="q6" aria-expanded="false" aria-controls="a6"><span>¿Qué requisitos piden?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p>Los platicas directamente por WhatsApp según tu caso.</p></div></div></div>
+      <div class="qa rv" style="--d:.3s"><h3><button type="button" id="q7" aria-expanded="false" aria-controls="a7"><span>¿Qué monto puedo pedir?</span><i class="plus" aria-hidden="true"></i></button></h3><div class="ans" id="a7" role="region" aria-labelledby="q7"><div><p>El monto se platica por WhatsApp. Usa el simulador para ver cómo quedarían tus cuotas.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- S9 · Contacto -->
+<section class="sec darkest diag contact" id="contacto" aria-labelledby="t-con" style="--prev:var(--ivory)">
+  <div class="c-glow" id="cGlow" aria-hidden="true"></div>
+  <svg class="crown crown-con" id="crownCon" viewBox="-300 -300 600 600" aria-hidden="true" focusable="false"></svg>
+  <canvas class="hcanvas" id="contactCanvas" aria-hidden="true"></canvas>
+  <div class="wrap con-grid">
+    <div class="con-text">
+      <p class="label rv">08 — EL PRIMER PASO</p>
+      <h2 class="h2 mask rv-h" id="t-con"><span class="line"><span style="--l:0">Tu semana 1</span></span> <span class="line"><span style="--l:1">empieza con un mensaje.</span></span></h2>
+      <p class="lead rv" style="--d:.15s">Cuéntanos cuánto necesitas. Te respondemos por WhatsApp y lo platicamos con calma.</p>
+      <ul class="checks rv" style="--d:.25s">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#F4C95D" stroke-width="1.5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#FFE29A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>13 cuotas semanales</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#F4C95D" stroke-width="1.5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#FFE29A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>10% del préstamo por cuota</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="#F4C95D" stroke-width="1.5"/><path d="M7 12.500l3.500 3.500L17 9" fill="none" stroke="#FFE29A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Trato directo por WhatsApp</li>
+      </ul>
+    </div>
+    <div class="fcard-wrap rv" data-rv="up" id="fWrap" style="--d:.1s">
+      <div class="fcard" id="fcard">
+        <form class="fcard-in" id="form" novalidate>
+          <div class="fld"><input id="f-nombre" name="nombre" type="text" placeholder=" " autocomplete="name" required aria-required="true"><label for="f-nombre">Nombre</label></div>
+          <div class="fld money-f"><input id="f-monto" name="monto" type="text" inputmode="numeric" placeholder=" " autocomplete="off"><label for="f-monto">¿Cuánto necesitas? (aproximado)</label><span class="pre" aria-hidden="true">$</span></div>
+          <div class="fld sel"><select id="f-motivo" name="motivo"><option value="">Elige una opción</option><option>Un imprevisto</option><option>Un proyecto</option><option>Mi negocio</option><option>Un gasto grande</option><option>Otro</option></select><label for="f-motivo" class="fixed">¿Para qué lo necesitas?</label></div>
+          <div class="fld"><textarea id="f-extra" name="extra" rows="3" placeholder=" "></textarea><label for="f-extra">Cuéntanos algo más (opcional)</label></div>
+          <p class="f-msg" id="fMsg" role="status" aria-live="polite"></p>
+          <button class="btn btn-block mag" type="submit" id="fSubmit"><svg class="wa" aria-hidden="true"><use href="#i-wa"/></svg><span>Mándame la info por WhatsApp</span></button>
+          <p class="wa-miss" id="waMiss" hidden>Por ahora el WhatsApp no está disponible desde la página. Vuelve a intentarlo en un rato.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="wordmark" id="wordmark" aria-hidden="true">JOSE LOPEZ</p>
+    <p class="wm-sub mono" aria-hidden="true">FINANCIAMIENTO</p>
+    <div class="foot-row">
+      <div class="foot-brand">
+        <img src="assets/logo-sm.png" alt="Logo de Jose Lopez Financiamiento" width="56" height="56">
+        <p>Préstamos de dinero para todo tipo de personas. 13 cuotas semanales del 10% del préstamo.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Pie de página">
+        <a href="#reglas">Reglas</a><a href="#como-funciona">Cómo funciona</a><a href="#simulador">Simulador</a><a href="#calendario">Calendario</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
+      </nav>
+      <p class="foot-wa"><a href="tel:+523121219656" id="footTel">WhatsApp: +52 312 121 9656</a></p>
+    </div>
+    <p class="aviso">Las simulaciones son ilustrativas. Condiciones, requisitos y aprobación se confirman directamente por WhatsApp.</p>
+    <p class="copy">© 2026 Jose Lopez Financiamiento. Todos los derechos reservados.</p>
+  </div>
+  <button class="totop" id="toTop" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="rgba(244,201,93,.25)" stroke-width="2"/><circle id="topArc" cx="24" cy="24" r="21" fill="none" stroke="#F4C95D" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="131.9" stroke-dashoffset="131.9" transform="rotate(-90 24 24)"/><path d="M24 31V17M17 23l7-7 7 7" fill="none" stroke="#FFE29A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" id="waFloat" href="#contacto" data-wa data-msg="Hola Jose, vi tu página y quiero información sobre un préstamo." aria-label="Escribir a Jose por WhatsApp">
+  <span class="wa-ring" aria-hidden="true"></span>
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+  <span class="wa-bubble" id="waBubble" aria-hidden="true">¿Platicamos?</span>
+</a>
+
+</body>
+</html>
